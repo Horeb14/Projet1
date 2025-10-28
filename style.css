@@ -1,0 +1,154 @@
+/* =======================
+   STYLE GLOBAL DU SITE
+   ======================= */
+body {
+    font-family: 'Poppins', Arial, Helvetica, sans-serif;
+    background-color: #5c4033; /* Marron foncé élégant */
+    color: #f4e1d2; /* Texte beige clair pour bon contraste */
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+    animation: fadeIn 1.2s ease-in-out; /* Apparition douce au chargement */
+}
+
+/* =======================
+   ANIMATIONS PERSONNALISÉES
+   ======================= */
+
+/* Effet de flottement (léger mouvement vertical en boucle) */
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-6px); }
+    100% { transform: translateY(0px); }
+}
+
+/* Effet de lumière argentée sur les titres */
+@keyframes glow {
+    0% { text-shadow: 2px 2px 10px rgba(255,255,255,0.3); }
+    50% { text-shadow: 2px 2px 20px rgba(255,255,255,0.7); }
+    100% { text-shadow: 2px 2px 10px rgba(255,255,255,0.3); }
+}
+
+/* Apparition progressive du contenu */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* =======================
+   TITRES PRINCIPAUX (H1)
+   ======================= */
+h1 {
+    color: #e6e6e6; /* Argenté clair */
+    text-shadow: 2px 2px 10px rgba(255,255,255,0.4);
+    font-size: 2.6em;
+    letter-spacing: 1px;
+    transition: transform 0.3s ease, color 0.3s ease;
+    animation: glow 3s ease-in-out infinite, fadeIn 1.5s ease-in-out;
+}
+
+/* Effet zoom et éclat blanc au survol */
+h1:hover {
+    transform: scale(1.05);
+    color: #ffffff;
+}
+
+/* =======================
+   SOUS-TITRES (H2)
+   ======================= */
+h2 {
+    color: #d9c8b2; /* Ton clair doux */
+    margin-top: 40px;
+    font-size: 1.8em;
+    transition: transform 0.3s ease, color 0.3s ease;
+    animation: float 4s ease-in-out infinite, fadeIn 1.6s ease-in-out;
+}
+
+/* Légère montée et changement de ton au survol */
+h2:hover {
+    transform: translateY(-3px);
+    color: #fff0d9;
+}
+
+/* =======================
+   PARAGRAPHES
+   ======================= */
+p {
+    line-height: 1.7; /* Améliore la lisibilité */
+    max-width: 800px;
+    margin: 0 auto 20px auto;
+    font-size: 1.05em;
+    animation: fadeIn 2s ease-in-out; /* Apparition douce */
+}
+
+/* =======================
+   LISTES DE PERSONNAGES
+   ======================= */
+ul {
+    list-style-type: none; /* Supprime les puces */
+    padding: 0;
+}
+
+/* Chaque élément de la liste a un effet de carte animée */
+li {
+    background: rgba(255, 255, 255, 0.08); /* Fond transparent */
+    margin: 8px auto;
+    padding: 12px;
+    width: 320px;
+    border-radius: 10px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.25);
+    transition: transform 0.4s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+    animation: fadeIn 2s ease-in-out;
+}
+
+/* Zoom et effet lumineux au survol */
+li:hover {
+    transform: scale(1.05);
+    background-color: rgba(255, 255, 255, 0.15);
+    box-shadow: 0 6px 12px rgba(255,255,255,0.2);
+}
+
+/* =======================
+   LIENS (RETOUR / NAVIGATION)
+   ======================= */
+a {
+    color: #e0d4c3; /* Couleur claire naturelle */
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+/* Légère lueur blanche et soulignement au survol */
+a:hover {
+    color: #ffffff;
+    text-shadow: 0 0 8px rgba(255,255,255,0.5);
+}
+
+/* =======================
+   IMAGES
+   ======================= */
+img {
+    border-radius: 10px; /* Coins arrondis */
+    margin-top: 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    animation: float 6s ease-in-out infinite, fadeIn 2s ease-in-out; /* Flottement + apparition */
+}
+
+/* Zoom et brillance douce au survol */
+img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 25px rgba(255,255,255,0.3);
+}
+
+/* =======================
+   DESIGN RESPONSIVE
+   ======================= */
+@media (max-width: 768px) {
+    body { padding: 15px; }
+    h1 { font-size: 2.2em; }
+    h2 { font-size: 1.5em; }
+    li { width: 90%; }
+    p { font-size: 1em; }
+    img { width: 90%; height: auto; }
+}
