@@ -3,8 +3,8 @@
    ======================= */
 body {
     font-family: 'Poppins', Arial, Helvetica, sans-serif;
-    background-color: #5c4033; /* Marron foncé élégant */
-    color: #f4e1d2; /* Texte beige clair pour bon contraste */
+    background-color: #0b1e3f; /* Bleu nuit profond */
+    color: #e6e6f0; /* Texte gris clair-bleuté */
     margin: 0;
     padding: 20px;
     text-align: center;
@@ -24,9 +24,9 @@ body {
 
 /* Effet de lumière argentée sur les titres */
 @keyframes glow {
-    0% { text-shadow: 2px 2px 10px rgba(255,255,255,0.3); }
-    50% { text-shadow: 2px 2px 20px rgba(255,255,255,0.7); }
-    100% { text-shadow: 2px 2px 10px rgba(255,255,255,0.3); }
+    0% { text-shadow: 2px 2px 10px rgba(255,255,255,0.2); }
+    50% { text-shadow: 2px 2px 20px rgba(173,216,230,0.8); } /* Lueur bleu argenté */
+    100% { text-shadow: 2px 2px 10px rgba(255,255,255,0.2); }
 }
 
 /* Apparition progressive du contenu */
@@ -39,8 +39,8 @@ body {
    TITRES PRINCIPAUX (H1)
    ======================= */
 h1 {
-    color: #e6e6e6; /* Argenté clair */
-    text-shadow: 2px 2px 10px rgba(255,255,255,0.4);
+    color: #cfdfff; /* Argenté bleuté */
+    text-shadow: 2px 2px 10px rgba(173,216,230,0.4);
     font-size: 2.6em;
     letter-spacing: 1px;
     transition: transform 0.3s ease, color 0.3s ease;
@@ -57,7 +57,7 @@ h1:hover {
    SOUS-TITRES (H2)
    ======================= */
 h2 {
-    color: #d9c8b2; /* Ton clair doux */
+    color: #a3b8ff; /* Bleu clair doux */
     margin-top: 40px;
     font-size: 1.8em;
     transition: transform 0.3s ease, color 0.3s ease;
@@ -67,36 +67,35 @@ h2 {
 /* Légère montée et changement de ton au survol */
 h2:hover {
     transform: translateY(-3px);
-    color: #fff0d9;
+    color: #dbe5ff;
 }
 
 /* =======================
    PARAGRAPHES
    ======================= */
 p {
-    line-height: 1.7; /* Améliore la lisibilité */
+    line-height: 1.7;
     max-width: 800px;
     margin: 0 auto 20px auto;
     font-size: 1.05em;
-    animation: fadeIn 2s ease-in-out; /* Apparition douce */
+    animation: fadeIn 2s ease-in-out;
 }
 
 /* =======================
    LISTES DE PERSONNAGES
    ======================= */
 ul {
-    list-style-type: none; /* Supprime les puces */
+    list-style-type: none;
     padding: 0;
 }
 
-/* Chaque élément de la liste a un effet de carte animée */
 li {
-    background: rgba(255, 255, 255, 0.08); /* Fond transparent */
+    background: rgba(255, 255, 255, 0.08);
     margin: 8px auto;
     padding: 12px;
     width: 320px;
     border-radius: 10px;
-    box-shadow: 0 3px 6px rgba(0,0,0,0.25);
+    box-shadow: 0 3px 6px rgba(0,0,0,0.35);
     transition: transform 0.4s ease, background-color 0.3s ease, box-shadow 0.3s ease;
     animation: fadeIn 2s ease-in-out;
 }
@@ -105,40 +104,40 @@ li {
 li:hover {
     transform: scale(1.05);
     background-color: rgba(255, 255, 255, 0.15);
-    box-shadow: 0 6px 12px rgba(255,255,255,0.2);
+    box-shadow: 0 6px 12px rgba(173,216,230,0.3);
 }
 
 /* =======================
    LIENS (RETOUR / NAVIGATION)
    ======================= */
 a {
-    color: #e0d4c3; /* Couleur claire naturelle */
+    color: #b0c4ff; /* Bleu clair doux */
     text-decoration: none;
     font-weight: bold;
     transition: color 0.3s ease, text-shadow 0.3s ease;
 }
 
-/* Légère lueur blanche et soulignement au survol */
+/* Légère lueur bleutée au survol */
 a:hover {
     color: #ffffff;
-    text-shadow: 0 0 8px rgba(255,255,255,0.5);
+    text-shadow: 0 0 8px rgba(173,216,230,0.7);
 }
 
 /* =======================
    IMAGES
    ======================= */
 img {
-    border-radius: 10px; /* Coins arrondis */
+    border-radius: 10px;
     margin-top: 25px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.6);
     transition: transform 0.4s ease, box-shadow 0.4s ease;
-    animation: float 6s ease-in-out infinite, fadeIn 2s ease-in-out; /* Flottement + apparition */
+    animation: float 6s ease-in-out infinite, fadeIn 2s ease-in-out;
 }
 
 /* Zoom et brillance douce au survol */
 img:hover {
     transform: scale(1.05);
-    box-shadow: 0 6px 25px rgba(255,255,255,0.3);
+    box-shadow: 0 6px 25px rgba(173,216,230,0.4);
 }
 
 /* =======================
